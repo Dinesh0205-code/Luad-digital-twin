@@ -1,0 +1,21 @@
+# Data files
+*.tsv
+*.gz
+*.csv
+*.pkl
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+
+# Logs
+*.txt
+*.log
+
+# Except if they are small or needed
+!requirements.txt
+!README.md
