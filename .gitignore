@@ -18,4 +18,3 @@ __pycache__/
 
 # Except if they are small or needed
 !requirements.txt
-!README.md
