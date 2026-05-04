@@ -60,18 +60,18 @@ LUAD_project/
 - scikit-learn
 - matplotlib
   ## Features
- Digital twin modeling using clinical + RNA-Seq data
- Survival prediction (XGBoost, Logistic, Random Forest)
- PCA-based genomic feature reduction (20k → 50 features)
- Model evaluation (ROC, confusion matrix, cross-validation)
- Interactive Streamlit dashboard for patient simulation
+- Digital twin modeling using clinical + RNA-Seq data
+ -Survival prediction (XGBoost, Logistic, Random Forest)
+ -PCA-based genomic feature reduction (20k → 50 features)
+ -Model evaluation (ROC, confusion matrix, cross-validation)
+ -Interactive Streamlit dashboard for patient simulation
 ## Target Audience
- Clinicians & hospitals (decision support)
- Researchers & academia (bioinformatics analysis)
- Pharma & biotech (patient stratification, trials)
- AI/ML developers (healthcare ML applications)
- Monetization Model
- SaaS subscription (tier-based access)
- API-based pricing (pay per prediction)
- Enterprise licensing (hospital deployment)
- Research & pharma partnerships
+ -Clinicians & hospitals (decision support)
+ -Researchers & academia (bioinformatics analysis)
+ -Pharma & biotech (patient stratification, trials)
+ -AI/ML developers (healthcare ML applications)
+ ## Monetization Model
+ -SaaS subscription (tier-based access)
+ -API-based pricing (pay per prediction)
+ -Enterprise licensing (hospital deployment)
+ -Research & pharma partnerships
